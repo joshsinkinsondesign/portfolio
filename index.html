@@ -72,7 +72,8 @@ a{color:#F4F4F2;text-decoration:none}a:hover{color:#7C93FF}
   <main id="top" style="display: flex; flex-direction: column">
 
     <section aria-label="Intro" style="width: 100%; max-width: 1440px; margin: 0 auto; box-sizing: border-box; min-height: calc(100vh - 73px); min-height: calc(100svh - 73px); padding: clamp(56px, 8vw, 120px) clamp(20px, 4vw, 64px) clamp(32px, 4vw, 56px); display: flex; flex-direction: column; justify-content: space-between; gap: 72px">
-      <div style="flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 32px">
+      <div style="flex: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 56px clamp(40px, 5vw, 96px)">
+      <div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: 32px">
         <p style="margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; font-family: 'JetBrains Mono', monospace; font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; color: #9C9C98">
           <span>Product Designer &amp; Design Lead</span>
           <span style="display: inline-flex; align-items: center; gap: 8px; color: #F4F4F2"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #16A34A"></span>Open to new roles</span>
@@ -82,6 +83,21 @@ a{color:#F4F4F2;text-decoration:none}a:hover{color:#7C93FF}
           <h1 style="margin: 0; font-weight: 600; font-size: clamp(34px, 3.8vw, 54px); line-height: 1.12; letter-spacing: -0.03em; max-width: 24ch; text-wrap: balance">I like taking messy ideas and turning them into products that feel obvious.</h1>
           <p style="margin: 0; font-size: clamp(17px, 1.4vw, 20px); line-height: 1.55; color: #9C9C98; max-width: 54ch; text-wrap: pretty">That’s taken me from three years of designing for Shopify merchants at Bluumly to building Klture, my own album-rating app for iPhone.</p>
         </div>
+      </div>
+      <a href="ridgeline.html" aria-label="Latest case study: Ridgeline, a concept coffee brand and packaging system" style="flex: 1 1 380px; min-width: 0; max-width: 640px; display: flex; flex-direction: column; gap: 16px">
+        <div style="display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid #F4F4F2; padding-top: 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em">
+          <span>Latest case study</span><span style="color: #7C93FF">New</span>
+        </div>
+        <div style="background: #161616; overflow: hidden"><img src="assets/images/ridgeline-mockup-huila-huehuetenango.webp" width="2400" height="1800" alt="Two Ridgeline coffee bags, a red Huila medium roast and a navy Huehuetenango dark roast" fetchpriority="high" style="width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; display: block"></div>
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: #9C9C98">Concept brand &middot; Packaging</span>
+          <span style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px">
+            <span style="font-size: 26px; font-weight: 600; letter-spacing: -0.02em">Ridgeline</span>
+            <span style="font-size: 16px; font-weight: 500; display: inline-flex; align-items: center; gap: 8px; border-bottom: 2px solid #7C93FF; padding-bottom: 2px">Read case study <span aria-hidden="true">→</span></span>
+          </span>
+          <span style="font-size: 16px; line-height: 1.5; color: #B4B4B0; max-width: 52ch">A wordmark and three-bag label system for a small-batch coffee roaster.</span>
+        </div>
+      </a>
       </div>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px 32px; border-top: 1px solid #F4F4F2; padding-top: 20px">
         <div style="display: flex; flex-direction: column; gap: 6px">
@@ -134,7 +150,7 @@ a{color:#F4F4F2;text-decoration:none}a:hover{color:#7C93FF}
         </div>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 40px 28px">
           <a href="signup-flow.html" style="display: flex; flex-direction: column; gap: 16px">
-            <div style="background: #161616; overflow: hidden"><img loading="lazy" src="assets/images/Bluumly_signup_flow.webp" alt="Bluumly sign up flow shown on a laptop" style="width: 100%; aspect-ratio: 2400 / 1543; object-fit: cover; display: block"></div>
+            <div style="background: #161616; overflow: hidden"><img loading="lazy" src="assets/bluumly-signup-hero-desktop.webp" width="1920" height="1080" alt="Bluumly's new sign-up screen, with Sign up with Shopify recommended" style="width: 100%; height: auto; aspect-ratio: 2400 / 1543; object-fit: cover; display: block"></div>
             <div style="display: flex; flex-direction: column; gap: 8px">
               <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: #9C9C98">Case study 01</span>
               <h3 style="margin: 0; font-size: 26px; font-weight: 600; letter-spacing: -0.02em">Signup Flow</h3>
@@ -147,7 +163,7 @@ a{color:#F4F4F2;text-decoration:none}a:hover{color:#7C93FF}
             </div>
           </a>
           <a href="campaign-creator.html" style="display: flex; flex-direction: column; gap: 16px">
-            <div style="background: #161616; overflow: hidden"><img loading="lazy" src="assets/images/createacampaign.webp" alt="Bluumly Campaign Creator shown on a laptop" style="width: 100%; aspect-ratio: 2400 / 1543; object-fit: cover; display: block"></div>
+            <div style="background: #161616; overflow: hidden"><img loading="lazy" src="assets/bluumly-campaign-hero-desktop.webp" width="1920" height="1080" alt="Bluumly's campaign review screen with a campaign timeline and post preview" style="width: 100%; height: auto; aspect-ratio: 2400 / 1543; object-fit: cover; display: block"></div>
             <div style="display: flex; flex-direction: column; gap: 8px">
               <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: #9C9C98">Case study 02 · <span style="color: #7C93FF">Flagship feature</span></span>
               <h3 style="margin: 0; font-size: 26px; font-weight: 600; letter-spacing: -0.02em">Campaign Creator</h3>
@@ -165,7 +181,7 @@ a{color:#F4F4F2;text-decoration:none}a:hover{color:#7C93FF}
         <div style="display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid #F4F4F2; padding-top: 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em">
           <span>Independent</span><span style="color: #9C9C98">Concept, brand &amp; build</span>
         </div>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 40px 28px">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 40px 28px">
           <a href="klture.html" style="display: flex; flex-direction: column; gap: 16px">
             <div style="background: #161616; overflow: hidden"><img loading="lazy" src="assets/images/klture-hero.webp" width="2400" height="1350" alt="The Klture logo, a K built from a bar, a block and an arc, in lime above the wordmark KLTURE" style="width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; display: block"></div>
             <div style="display: flex; flex-direction: column; gap: 8px">
@@ -177,6 +193,18 @@ a{color:#F4F4F2;text-decoration:none}a:hover{color:#7C93FF}
                 <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; padding: 4px 10px; border: 1px solid #3A3A38; border-radius: 999px; color: #C8C8C4">SwiftUI</span>
                 <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; padding: 4px 10px; border: 1px solid #3A3A38; border-radius: 999px; color: #C8C8C4">Design system</span>
                 <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; padding: 4px 10px; border: 1px solid #3A3A38; border-radius: 999px; color: #C8C8C4">0 &rarr; 1</span>
+              </div>
+            </div>
+          </a>
+          <a href="ridgeline.html" style="display: flex; flex-direction: column; gap: 16px">
+            <div style="background: #161616; overflow: hidden"><img loading="lazy" src="assets/images/ridgeline-thumb.webp" width="1600" height="900" alt="The white Ridgeline wordmark over a woven basket of red coffee cherries" style="width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; display: block"></div>
+            <div style="display: flex; flex-direction: column; gap: 8px">
+              <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: #9C9C98">Concept brand</span>
+              <h3 style="margin: 0; font-size: 26px; font-weight: 600; letter-spacing: -0.02em">Ridgeline</h3>
+              <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #B4B4B0; max-width: 52ch">A wordmark and three-bag label system for a small-batch coffee roaster, with the ridgeline cut into the letters themselves.</p>
+              <div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px">
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; padding: 4px 10px; border: 1px solid #3A3A38; border-radius: 999px; color: #C8C8C4">Wordmark</span>
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; padding: 4px 10px; border: 1px solid #3A3A38; border-radius: 999px; color: #C8C8C4">Packaging</span>
               </div>
             </div>
           </a>
