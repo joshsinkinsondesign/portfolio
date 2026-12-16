@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Signup Flow — Josh Sinkinson</title>
 <meta name="description" content="Reducing friction in Bluumly's onboarding to fix a broken first impression.">
-<meta name="theme-color" content="#0A0A0A">
+<meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://www.joshsinkinsondesign.com/signup-flow">
 
 <meta property="og:type" content="website">
@@ -27,139 +27,87 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="assets/images/favicon-180.png">
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:dark}
-body{margin:0;background:#0A0A0A}
-a{color:#F4F4F2;text-decoration:none}a:hover{color:#7C93FF}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
 </head>
 <body>
-<div style="background: #0A0A0A; color: #F4F4F2; font-family: 'Inter Tight', system-ui, sans-serif; display: flex; flex-direction: column; min-height: 100vh">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Josh Sinkinson, home"><svg viewBox="0 0 284.9 261.15" aria-hidden="true"><path fill="currentColor" d="M260.71,142.72c7.87,3.15,14.27,7.41,12.59,15.34-.65,3.08-3.03,6.22-6.52,7.41l-15.31,5.19c-20.53,6.96-40.34,14.69-60,24.06-25.89,12.33-50.51,26.15-74.61,41.53l-21.82,13.93c-3.9,2.49-7.92,4.95-12.37,6.16-3.55.96-7.7-.6-9.77-3.04-5.51-6.49-.04-15.3,5.41-22.87,9.79-13.61,19.64-26.75,30.32-39.67l13.22-14.88,6.46-7.3-31.02,1.99-54.95,71.75c-4.43,5.78-8.54,11.3-13.87,15.92-2.83,2.46-6.78,3.44-10.32,2.59-7.86-1.9-8.96-10.31-9.87-18.09-1.33-11.35-3.3-22.19-5.67-33.38-3.86-18.18-5.87-33.73,12.06-43.76,7.68-3.75,15.7-5.74,24.38-7.15,16.3-2.64,32.55-3.74,49.2-5.05,25.16-31.67,50.76-62.02,77.82-92.69-11.06,4.9-21.14,9.53-32.11,13.38-17.51,4.77-37.13,8.74-54.51,3.47-5.15-1.56-11.6-6.05-10.83-9.38.14-.59,1.57-.91,2.26-.78,6.01,1.08,11.63,1.36,17.72.51,6.96-.97,13.68-2.14,20.44-4.22,12.48-3.83,24.4-7.97,36.41-13.26,26.25-11.56,50.41-26.61,72.59-44.66,2.16-1.76,3.89-3.73,6.26-4.88,3.71-1.79,8.18-.8,10.63,2.07s2.93,7.8.31,11.15l-7.09,6.92-15.12,15.22-11.49,12.07c-31.31,32.89-60.01,67.2-89.1,103.33l34.39-2.16,11.9-9.81,1.84-.36c.43-.08.34,1.53.12,2.02l-3.33,7.32,41.1-4.14c6.36-.64,14.85.68,16.44,5.96,1.73,5.73-7.44,10.61-14.63,11.57-18.09,2.43-35.87,3.82-54.15,5.31l-23.78,34.12c-4.56,6.54-9.85,12.02-14.18,19.09,43.6-27.04,86.27-49.5,134.68-65.98l-70.27-28.09c-8.65-3.46-17.87-7.26-17.43-15.71.17-3.36,2.19-7.22,5.8-8.66l11.3-4.51,63.08-19.04c10.71-3.23,48.27-9.36,49.56-3.4.09.41-.56,1.52-.93,1.72l-11.9,6.15c-11.02,4.52-21.54,9.03-32.98,12.57l-54.09,16.76,75.73,30.33ZM19.44,203.33l5.89,32.1,47.87-63.01c-17.1,1.55-34.95,2.63-50.04,8.64-2.69,1.69-4.59,3.52-5.41,6.55-.09,5.34.67,10.19,1.68,15.73Z"/></svg><span>Josh Sinkinson</span></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+<a class="cs-back" href="index.html#work">‹ All work</a>
 
-  <header style="position: sticky; top: 0; z-index: 20; background: rgba(10,10,10,0.88); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid #262626">
-    <div style="max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding: 14px clamp(20px, 4vw, 64px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-      <a href="index.html" aria-label="Josh Sinkinson — home" style="display: flex; align-items: center; min-height: 44px">
-        <svg viewBox="0 0 284.9 261.15" width="44" height="40" aria-hidden="true"><path fill="currentColor" d="M260.71,142.72c7.87,3.15,14.27,7.41,12.59,15.34-.65,3.08-3.03,6.22-6.52,7.41l-15.31,5.19c-20.53,6.96-40.34,14.69-60,24.06-25.89,12.33-50.51,26.15-74.61,41.53l-21.82,13.93c-3.9,2.49-7.92,4.95-12.37,6.16-3.55.96-7.7-.6-9.77-3.04-5.51-6.49-.04-15.3,5.41-22.87,9.79-13.61,19.64-26.75,30.32-39.67l13.22-14.88,6.46-7.3-31.02,1.99-54.95,71.75c-4.43,5.78-8.54,11.3-13.87,15.92-2.83,2.46-6.78,3.44-10.32,2.59-7.86-1.9-8.96-10.31-9.87-18.09-1.33-11.35-3.3-22.19-5.67-33.38-3.86-18.18-5.87-33.73,12.06-43.76,7.68-3.75,15.7-5.74,24.38-7.15,16.3-2.64,32.55-3.74,49.2-5.05,25.16-31.67,50.76-62.02,77.82-92.69-11.06,4.9-21.14,9.53-32.11,13.38-17.51,4.77-37.13,8.74-54.51,3.47-5.15-1.56-11.6-6.05-10.83-9.38.14-.59,1.57-.91,2.26-.78,6.01,1.08,11.63,1.36,17.72.51,6.96-.97,13.68-2.14,20.44-4.22,12.48-3.83,24.4-7.970,36.41-13.26,26.25-11.56,50.41-26.61,72.59-44.66,2.16-1.76,3.89-3.73,6.26-4.88,3.71-1.79,8.18-.8,10.63,2.07s2.93,7.8.31,11.15l-7.09,6.92-15.12,15.22-11.49,12.07c-31.31,32.89-60.01,67.2-89.1,103.33l34.39-2.16,11.9-9.81,1.84-.36c.43-.08.34,1.53.12,2.02l-3.33,7.32,41.1-4.14c6.36-.64,14.85.68,16.44,5.96,1.73,5.73-7.44,10.61-14.63,11.57-18.09,2.43-35.87,3.82-54.15,5.31l-23.78,34.12c-4.56,6.54-9.85,12.02-14.18,19.09,43.6-27.04,86.27-49.5,134.68-65.98l-70.27-28.09c-8.65-3.46-17.87-7.26-17.43-15.71.17-3.36,2.19-7.22,5.8-8.66l11.3-4.51,63.08-19.04c10.71-3.23,48.27-9.36,49.56-3.4.09.41-.56,1.52-.93,1.72l-11.9,6.15c-11.02,4.52-21.54,9.03-32.98,12.57l-54.09,16.76,75.73,30.33ZM19.44,203.33l5.89,32.1,47.87-63.01c-17.1,1.55-34.95,2.63-50.04,8.64-2.69,1.69-4.59,3.52-5.41,6.55-.09,5.34.67,10.19,1.68,15.73Z"></path></svg>
-      </a>
-      <nav aria-label="Primary" style="display: flex; flex-wrap: wrap; gap: 4px 28px; font-size: 17px; font-weight: 500">
-        <a href="index.html#work" style="padding: 12px 0">Work</a>
-        <a href="index.html#about" style="padding: 12px 0">About</a>
-        <a href="index.html#contact" style="padding: 12px 0">Contact</a>
-      </nav>
-    </div>
-  </header>
+<header class="cs-hero">
+  <p class="eyebrow">Case study 01 — Bluumly</p>
+  <h1>Signup Flow</h1>
+  <p class="cs-lede">Reducing friction in Bluumly's onboarding to fix a broken first impression.</p>
+  <dl class="cs-facts"><div><dt>Company</dt><dd>Bluumly</dd></div><div><dt>Role</dt><dd>Sole designer</dd></div><div><dt>Focus</dt><dd>Onboarding, 0 → 1, Shopify OAuth</dd></div></dl>
+</header>
 
-  <main style="flex: 1 0 auto; width: 100%; max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding: 0 clamp(20px, 4vw, 64px)">
-    <a href="index.html#work" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-top: 28px; font-family: 'JetBrains Mono', monospace; font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; color: #9C9C98">← All work</a>
+<figure class="cs-figure"><picture><source height="1080" media="(max-width: 640px)" srcset="assets/bluumly-signup-hero-mobile.webp" width="1080"/><img alt="Bluumly's new sign-up screen in a browser window, with Sign up with Shopify recommended above email and other options in a dropdown" class="zoomable" decoding="async" height="1080" src="assets/bluumly-signup-hero-desktop.webp" width="1920"/></picture></figure>
 
-    <section aria-labelledby="cs-title" style="padding: clamp(40px, 6vw, 88px) 0 48px; display: flex; flex-direction: column; gap: 28px">
-      <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; color: #9C9C98">Case study 01 — Bluumly</p>
-      <h1 id="cs-title" style="margin: 0; font-weight: 600; font-size: clamp(52px, 9vw, 144px); line-height: 0.92; letter-spacing: -0.045em">Signup Flow</h1>
-      <p style="margin: 0; max-width: 34ch; font-size: clamp(22px, 2.2vw, 30px); line-height: 1.3; letter-spacing: -0.015em; color: #D6D6D2">Reducing friction in Bluumly's onboarding to fix a broken first impression.</p>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px 32px; border-top: 1px solid #F4F4F2; padding-top: 20px; margin-top: 24px">
-        <div style="display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: #9C9C98">Company</span><span style="font-size: 18px; font-weight: 500">Bluumly</span></div>
-        <div style="display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: #9C9C98">Role</span><span style="font-size: 18px; font-weight: 500">Sole designer</span></div>
-        <div style="display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: #9C9C98">Focus</span><span style="font-size: 18px; font-weight: 500">Onboarding, 0 → 1, Shopify OAuth</span></div>
-      </div>
-    </section>
+<section class="cs-section"><h2 class="cs-label"><span class="num">01</span>The problem</h2><div class="cs-body">
+<p>When Bluumly narrowed its target market from all small business owners to a more specific group, Shopify store owners, our sign-up flow needed to change with it. People were signing up, but they weren’t sticking around.</p>
+<p>I sat down with our marketing lead to figure out where they were dropping off. I can’t show the session recordings here since Bluumly has shut down, but Microsoft Clarity made the pattern clear: users were leaving right after creating an account. No store connected, no social media connected, just gone.</p>
+</div></section>
 
-    <figure style="margin: 0 0 32px; background: #161616"><picture><source media="(max-width: 640px)" srcset="assets/bluumly-signup-hero-mobile.webp" width="1080" height="1080"><img src="assets/bluumly-signup-hero-desktop.webp" width="1920" height="1080" alt="Bluumly's new sign-up screen in a browser window, with Sign up with Shopify recommended above email and other options in a dropdown" style="width: 100%; height: auto; display: block"></picture></figure>
+<figure class="cs-figure"><picture><source height="5068" media="(max-width: 640px)" srcset="assets/bluumly-signup-old-flow-mobile.webp" width="1080"/><img alt="The original six-step Bluumly sign-up flow: account creation, generating demo posts, demo posts, password creation, connect your store, and connect social media" class="zoomable" decoding="async" height="1080" loading="lazy" src="assets/bluumly-signup-old-flow-desktop.webp" width="1920"/></picture></figure>
 
+<section class="cs-section"><h2 class="cs-label"><span class="num">02</span>Digging deeper</h2><div class="cs-body">
+<p>We tried to set up interviews with users, but unfortunately never heard back. Instead, we were able to bring in an outside designer to test the flow and share their thoughts. I set up a 1:1 with them to walk through the flow from start to finish, and I was genuinely excited to hear what they thought could be better.</p>
+<p>As the sole designer, any feedback is good feedback. Even when not every note gets used, it helps build consensus around the product. Their session pointed to one core problem: <strong>option paralysis.</strong></p>
+</div></section>
 
-    <div style="display: flex; flex-wrap: wrap; gap: 16px 64px; padding: 56px 0; border-top: 1px solid #262626">
-      <h2 style="flex: 1 1 220px; margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.04em; color: #9C9C98; padding-top: 6px">01 — The problem</h2>
-      <div style="flex: 999 1 520px; min-width: 0; max-width: 780px; display: flex; flex-direction: column; gap: 20px">
-        <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #D6D6D2">When Bluumly narrowed its target market from all small business owners to a more specific group, Shopify store owners, our sign-up flow needed to change with it. People were signing up, but they weren’t sticking around.</p>
-        <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #D6D6D2">I sat down with our marketing lead to figure out where they were dropping off. I can’t show the session recordings here since Bluumly has shut down, but Microsoft Clarity made the pattern clear: users were leaving right after creating an account. No store connected, no social media connected, just gone.</p>
-      </div>
-    </div>
+<section class="cs-section"><h2 class="cs-label"><span class="num">03</span>AI-assisted workflow</h2><div class="cs-body">
+<p>Following my session with the outside designer, I brought their feedback directly into a working prototype using Figma Make. Rather than rebuilding the flow from scratch, I used AI to generate a refined iteration of the existing user flow — capturing the structural improvements quickly. From there, I took the core layout and idea as a foundation, then layered in Bluumly’s branding guidelines and built out fully editable frames ready for handoff to our front-end developer.</p>
+</div></section>
 
-    <figure style="margin: 0 0 32px; background: #161616"><picture><source media="(max-width: 640px)" srcset="assets/bluumly-signup-old-flow-mobile.webp" width="1080" height="5068"><img loading="lazy" src="assets/bluumly-signup-old-flow-desktop.webp" width="1920" height="1080" alt="The original six-step Bluumly sign-up flow: account creation, generating demo posts, demo posts, password creation, connect your store, and connect social media" style="width: 100%; height: auto; display: block"></picture></figure>
+<section class="cs-section"><h2 class="cs-label"><span class="num">04</span>What we changed</h2><div class="cs-body">
+<h3>Shopify sign-up goes first</h3>
+<p>I’d recently figured out a way to bring Shopify into the sign-up flow, so signing up with Shopify connected your store automatically, with no extra onboarding step. The problem was that it was buried under the other sign-up options (Google and Facebook). The designer suggested tucking those into a dropdown, which cut down the choices without getting rid of any of them.</p>
+<p>“Sign up with Shopify” got the highest visual priority, with email right below it and the other options under the dropdown.</p>
+</div></section>
 
-    <div style="display: flex; flex-wrap: wrap; gap: 16px 64px; padding: 56px 0; border-top: 1px solid #262626">
-      <h2 style="flex: 1 1 220px; margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.04em; color: #9C9C98; padding-top: 6px">02 — Digging deeper</h2>
-      <div style="flex: 999 1 520px; min-width: 0; max-width: 780px; display: flex; flex-direction: column; gap: 20px">
-        <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #D6D6D2">We tried to set up interviews with users, but unfortunately never heard back. Instead, we were able to bring in an outside designer to test the flow and share their thoughts. I set up a 1:1 with them to walk through the flow from start to finish, and I was genuinely excited to hear what they thought could be better.</p>
-        <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #D6D6D2">As the sole designer, any feedback is good feedback. Even when not every note gets used, it helps build consensus around the product. Their session pointed to one core problem: <strong style="font-weight: 600; color: #F4F4F2">option paralysis.</strong></p>
-      </div>
-    </div>
+<figure class="cs-figure"><video aria-label="Screen recording of the redesigned Bluumly signup flow" autoplay="" loop="" muted="" playsinline="" preload="metadata" src="assets/video/Scene-1.webm"></video></figure>
 
-    <div style="display: flex; flex-wrap: wrap; gap: 16px 64px; padding: 56px 0; border-top: 1px solid #262626">
-      <h2 style="flex: 1 1 220px; margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.04em; color: #9C9C98; padding-top: 6px">03 — AI-assisted workflow</h2>
-      <div style="flex: 999 1 520px; min-width: 0; max-width: 780px; display: flex; flex-direction: column; gap: 20px">
-        <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #D6D6D2">Following my session with the outside designer, I brought their feedback directly into a working prototype using Figma Make. Rather than rebuilding the flow from scratch, I used AI to generate a refined iteration of the existing user flow — capturing the structural improvements quickly. From there, I took the core layout and idea as a foundation, then layered in Bluumly’s branding guidelines and built out fully editable frames ready for handoff to our front-end developer.</p>
-      </div>
-    </div>
+<section class="cs-section cont"><div class="cs-label" aria-hidden="true"></div><div class="cs-body">
+<h3>Three channels up front, not all of them</h3>
+<p>The social media connection step had the same problem. Bluumly originally showed every social channel on a single screen. That made sense when our users were newer to social media, but Shopify store owners tended to be more savvy and knew what they wanted to connect. Showing everything at once just read as a lack of focus.</p>
+<p>I sat down with our marketing lead to look at which channels were driving the most engagement and which ones users were connecting most. After that it was clear this step needed the same treatment as sign-up. We showed our three most popular channels up front, Instagram, Facebook, and Pinterest, and labeled them as the most popular with our users, so even someone with little to no social media experience had some guidance. The rest moved under a dropdown.</p>
+</div></section>
 
-    <div style="display: flex; flex-wrap: wrap; gap: 16px 64px; padding: 56px 0; border-top: 1px solid #262626">
-      <h2 style="flex: 1 1 220px; margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.04em; color: #9C9C98; padding-top: 6px">04 — What we changed</h2>
-      <div style="flex: 999 1 520px; min-width: 0; max-width: 780px; display: flex; flex-direction: column; gap: 20px">
-        <h3 style="margin: 12px 0 0; font-size: 26px; font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: #F4F4F2">Shopify sign-up goes first</h3>
-        <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #D6D6D2">I’d recently figured out a way to bring Shopify into the sign-up flow, so signing up with Shopify connected your store automatically, with no extra onboarding step. The problem was that it was buried under the other sign-up options (Google and Facebook). The designer suggested tucking those into a dropdown, which cut down the choices without getting rid of any of them.</p>
-        <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #D6D6D2">“Sign up with Shopify” got the highest visual priority, with email right below it and the other options under the dropdown.</p>
-      </div>
-    </div>
+<div class="cs-figs" style="--min:320px"><figure class="cs-figure"><picture><source height="2681" media="(max-width: 640px)" srcset="assets/bluumly-signup-social-before-after-mobile.webp" width="1080"/><img alt="Before and after of the Connect your social channels step: every platform on one screen, versus Instagram, Facebook and Pinterest up front with the rest in a dropdown" class="zoomable" decoding="async" height="1080" loading="lazy" src="assets/bluumly-signup-social-before-after-desktop.webp" width="1920"/></picture></figure><figure class="cs-figure"><video aria-label="Screen recording of the Bluumly social channel connection flow" autoplay="" loop="" muted="" playsinline="" preload="metadata" src="assets/video/Scene-2__2_.webm"></video></figure></div>
 
-    <figure style="margin: 0 0 32px; background: #161616"><video src="assets/video/Scene-1.webm" autoplay muted loop playsinline aria-label="Screen recording of the redesigned Bluumly signup flow" style="width: 100%; display: block"></video></figure>
+<section class="cs-section cont"><div class="cs-label" aria-hidden="true"></div><div class="cs-body">
+<h3>Tutorials that stay out of the way</h3>
+<p>Lastly, we added small, non-invasive tutorial banners. By non-invasive, I mean they don’t dictate the speed, choices, or path a user takes. Power users can ignore them, and anyone who needs a little more help can follow along.</p>
+</div></section>
 
-    <div style="display: flex; flex-wrap: wrap; gap: 16px 64px; padding: 24px 0 56px">
-      <div aria-hidden="true" style="flex: 1 1 220px"></div>
-      <div style="flex: 999 1 520px; min-width: 0; max-width: 780px; display: flex; flex-direction: column; gap: 20px">
-        <h3 style="margin: 12px 0 0; font-size: 26px; font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: #F4F4F2">Three channels up front, not all of them</h3>
-        <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #D6D6D2">The social media connection step had the same problem. Bluumly originally showed every social channel on a single screen. That made sense when our users were newer to social media, but Shopify store owners tended to be more savvy and knew what they wanted to connect. Showing everything at once just read as a lack of focus.</p>
-        <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #D6D6D2">I sat down with our marketing lead to look at which channels were driving the most engagement and which ones users were connecting most. After that it was clear this step needed the same treatment as sign-up. We showed our three most popular channels up front, Instagram, Facebook, and Pinterest, and labeled them as the most popular with our users, so even someone with little to no social media experience had some guidance. The rest moved under a dropdown.</p>
-      </div>
-    </div>
+<figure class="cs-figure"><picture><source height="3769" media="(max-width: 640px)" srcset="assets/bluumly-signup-new-flow-mobile.webp" width="1080"/><img alt="The new three-step sign-up flow: sign up with Shopify, connect social channels, and land in a first campaign with a tutorial banner" class="zoomable" decoding="async" height="1080" loading="lazy" src="assets/bluumly-signup-new-flow-desktop.webp" width="1920"/></picture></figure>
 
-    <div style="display: flex; flex-direction: column; gap: 24px; margin-bottom: 32px">
-      <figure style="margin: 0; background: #161616"><picture><source media="(max-width: 640px)" srcset="assets/bluumly-signup-social-before-after-mobile.webp" width="1080" height="2681"><img loading="lazy" src="assets/bluumly-signup-social-before-after-desktop.webp" width="1920" height="1080" alt="Before and after of the Connect your social channels step: every platform on one screen, versus Instagram, Facebook and Pinterest up front with the rest in a dropdown" style="width: 100%; height: auto; display: block"></picture></figure>
-      <figure style="margin: 0; background: #161616"><video src="assets/video/Scene-2__2_.webm" autoplay muted loop playsinline aria-label="Screen recording of the Bluumly social channel connection flow" style="width: 100%; display: block"></video></figure>
-    </div>
+<section class="cs-section"><h2 class="cs-label"><span class="num">05</span>Outcome</h2><div class="cs-body">
+<p>Our user count didn’t skyrocket, but far more of the people who signed up actually made it through onboarding.</p>
+<ul class="stats"><li><span class="n big">~90%</span><span class="t">Jump in users finishing onboarding after signing up with Shopify</span></li><li><span class="n big">75%</span><span class="t">Fewer users dropping off in the middle of campaign creation</span></li></ul>
+<p class="kicker">What changed</p>
+<ul class="stats"><li><span class="n">6 → 3</span><span class="t">Cut the signup flow from 6 steps to 3, removing the demo redirect, separate password creation, and manual store connection screen</span></li><li><span class="n">1-click</span><span class="t">Replaced manual store connection with one-click Shopify OAuth — matching how our actual users, Shopify store owners, already expect to sign in</span></li><li><span class="n">7 → 3</span><span class="t">Narrowed visible social platform options from 7 to 3, moving the rest under a dropdown to reduce decision fatigue</span></li><li><span class="n">No nav</span><span class="t">Stripped the nav bar until onboarding was complete, removing exit points before account creation</span></li></ul>
+</div></section>
 
-    <div style="display: flex; flex-wrap: wrap; gap: 16px 64px; padding: 24px 0 56px">
-      <div aria-hidden="true" style="flex: 1 1 220px"></div>
-      <div style="flex: 999 1 520px; min-width: 0; max-width: 780px; display: flex; flex-direction: column; gap: 20px">
-        <h3 style="margin: 12px 0 0; font-size: 26px; font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: #F4F4F2">Tutorials that stay out of the way</h3>
-        <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #D6D6D2">Lastly, we added small, non-invasive tutorial banners. By non-invasive, I mean they don’t dictate the speed, choices, or path a user takes. Power users can ignore them, and anyone who needs a little more help can follow along.</p>
-      </div>
-    </div>
-
-    <figure style="margin: 0 0 32px; background: #161616"><picture><source media="(max-width: 640px)" srcset="assets/bluumly-signup-new-flow-mobile.webp" width="1080" height="3769"><img loading="lazy" src="assets/bluumly-signup-new-flow-desktop.webp" width="1920" height="1080" alt="The new three-step sign-up flow: sign up with Shopify, connect social channels, and land in a first campaign with a tutorial banner" style="width: 100%; height: auto; display: block"></picture></figure>
-
-    <div style="display: flex; flex-wrap: wrap; gap: 16px 64px; padding: 56px 0; border-top: 1px solid #262626">
-      <h2 style="flex: 1 1 220px; margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.04em; color: #9C9C98; padding-top: 6px">05 — Outcome</h2>
-      <div style="flex: 999 1 520px; min-width: 0; max-width: 900px; display: flex; flex-direction: column; gap: 36px">
-        <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #D6D6D2">Our user count didn’t skyrocket, but far more of the people who signed up actually made it through onboarding.</p>
-        <ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 0 40px">
-          <li style="display: flex; flex-direction: column; gap: 10px; padding: 24px 0; border-top: 1px solid #F4F4F2"><span style="font-size: 56px; font-weight: 600; letter-spacing: -0.04em; line-height: 1; color: #7C93FF">~90%</span><span style="font-size: 17px; line-height: 1.55; color: #D6D6D2">Jump in users finishing onboarding after signing up with Shopify</span></li>
-          <li style="display: flex; flex-direction: column; gap: 10px; padding: 24px 0; border-top: 1px solid #F4F4F2"><span style="font-size: 56px; font-weight: 600; letter-spacing: -0.04em; line-height: 1; color: #7C93FF">75%</span><span style="font-size: 17px; line-height: 1.55; color: #D6D6D2">Fewer users dropping off in the middle of campaign creation</span></li>
-        </ul>
-        <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: #9C9C98; margin-top: 8px">What changed</p>
-        <ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 0 40px">
-          <li style="display: flex; flex-direction: column; gap: 10px; padding: 24px 0; border-top: 1px solid #F4F4F2"><span style="font-size: 40px; font-weight: 600; letter-spacing: -0.04em; line-height: 1; color: #F4F4F2">6 → 3</span><span style="font-size: 17px; line-height: 1.55; color: #D6D6D2">Cut the signup flow from 6 steps to 3, removing the demo redirect, separate password creation, and manual store connection screen</span></li>
-          <li style="display: flex; flex-direction: column; gap: 10px; padding: 24px 0; border-top: 1px solid #F4F4F2"><span style="font-size: 40px; font-weight: 600; letter-spacing: -0.04em; line-height: 1; color: #F4F4F2">1-click</span><span style="font-size: 17px; line-height: 1.55; color: #D6D6D2">Replaced manual store connection with one-click Shopify OAuth — matching how our actual users, Shopify store owners, already expect to sign in</span></li>
-          <li style="display: flex; flex-direction: column; gap: 10px; padding: 24px 0; border-top: 1px solid #F4F4F2"><span style="font-size: 40px; font-weight: 600; letter-spacing: -0.04em; line-height: 1; color: #F4F4F2">7 → 3</span><span style="font-size: 17px; line-height: 1.55; color: #D6D6D2">Narrowed visible social platform options from 7 to 3, moving the rest under a dropdown to reduce decision fatigue</span></li>
-          <li style="display: flex; flex-direction: column; gap: 10px; padding: 24px 0; border-top: 1px solid #F4F4F2"><span style="font-size: 40px; font-weight: 600; letter-spacing: -0.04em; line-height: 1; color: #F4F4F2">No nav</span><span style="font-size: 17px; line-height: 1.55; color: #D6D6D2">Stripped the nav bar until onboarding was complete, removing exit points before account creation</span></li>
-        </ul>
-      </div>
-    </div>
-
-    <a href="campaign-creator.html" style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 32px; padding: 56px 0 72px; border-top: 1px solid #F4F4F2">
-      <span style="display: flex; flex-direction: column; gap: 14px">
-        <span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; color: #9C9C98">Next case study</span>
-        <span style="font-weight: 600; font-size: clamp(40px, 6vw, 96px); line-height: 0.95; letter-spacing: -0.04em">Campaign Creator</span>
-      </span>
-      <span aria-hidden="true" style="font-size: clamp(40px, 6vw, 96px); line-height: 0.95; color: #7C93FF">→</span>
-    </a>
-  </main>
-
-  <footer style="background: #141414; color: #A3A3A0">
-    <div style="max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding: 24px clamp(20px, 4vw, 64px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; font-family: 'JetBrains Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em">
-      <span>Josh Sinkinson © 2026</span>
-      <a href="index.html" style="color: #FFFFFF; padding: 12px 0">Back to home</a>
-    </div>
-  </footer>
-</div>
+<a class="cs-next" href="campaign-creator.html"><span><small>Next case study</small><b>Campaign Creator</b></span><span class="link">View ›</span></a>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span class="mark"><svg viewBox="0 0 284.9 261.15" aria-hidden="true"><path fill="currentColor" d="M260.71,142.72c7.87,3.15,14.27,7.41,12.59,15.34-.65,3.08-3.03,6.22-6.52,7.41l-15.31,5.19c-20.53,6.96-40.34,14.69-60,24.06-25.89,12.33-50.51,26.15-74.61,41.53l-21.82,13.93c-3.9,2.49-7.92,4.95-12.37,6.16-3.55.96-7.7-.6-9.77-3.04-5.51-6.49-.04-15.3,5.41-22.87,9.79-13.61,19.64-26.75,30.32-39.67l13.22-14.88,6.46-7.3-31.02,1.99-54.95,71.75c-4.43,5.78-8.54,11.3-13.87,15.92-2.83,2.46-6.78,3.44-10.32,2.59-7.86-1.9-8.96-10.31-9.87-18.09-1.33-11.35-3.3-22.19-5.67-33.38-3.86-18.18-5.87-33.73,12.06-43.76,7.68-3.75,15.7-5.74,24.38-7.15,16.3-2.64,32.55-3.74,49.2-5.05,25.16-31.67,50.76-62.02,77.82-92.69-11.06,4.9-21.14,9.53-32.11,13.38-17.51,4.77-37.13,8.74-54.51,3.47-5.15-1.56-11.6-6.05-10.83-9.38.14-.59,1.57-.91,2.26-.78,6.01,1.08,11.63,1.36,17.72.51,6.96-.97,13.68-2.14,20.44-4.22,12.48-3.83,24.4-7.97,36.41-13.26,26.25-11.56,50.41-26.61,72.59-44.66,2.16-1.76,3.89-3.73,6.26-4.88,3.71-1.79,8.18-.8,10.63,2.07s2.93,7.8.31,11.15l-7.09,6.92-15.12,15.22-11.49,12.07c-31.31,32.89-60.01,67.2-89.1,103.33l34.39-2.16,11.9-9.81,1.84-.36c.43-.08.34,1.53.12,2.02l-3.33,7.32,41.1-4.14c6.36-.64,14.85.68,16.44,5.96,1.73,5.73-7.44,10.61-14.63,11.57-18.09,2.43-35.87,3.82-54.15,5.31l-23.78,34.12c-4.56,6.54-9.85,12.02-14.18,19.09,43.6-27.04,86.27-49.5,134.68-65.98l-70.27-28.09c-8.65-3.46-17.87-7.26-17.43-15.71.17-3.36,2.19-7.22,5.8-8.66l11.3-4.51,63.08-19.04c10.71-3.23,48.27-9.36,49.56-3.4.09.41-.56,1.52-.93,1.72l-11.9,6.15c-11.02,4.52-21.54,9.03-32.98,12.57l-54.09,16.76,75.73,30.33ZM19.44,203.33l5.89,32.1,47.87-63.01c-17.1,1.55-34.95,2.63-50.04,8.64-2.69,1.69-4.59,3.52-5.41,6.55-.09,5.34.67,10.19,1.68,15.73Z"/></svg>© 2026 Josh Sinkinson</span>
+    <span>Made with Figma, Claude &amp; too much coffee</span>
+  </div>
+</footer>
 </body>
 </html>
