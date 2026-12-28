@@ -1,7 +1,7 @@
 body{margin:0;background:#121214}
 html{scroll-behavior:smooth}
 .ed-a:focus-visible,.ed-t:focus-visible{outline:3px solid #8FB0FF;outline-offset:3px}
-.ed-fig{position:absolute;left:46.8vw;top:210px;width:min(41vw,760px);height:auto;display:block}
+.ed-fig{position:absolute;left:32vw;top:223px;width:min(41vw,760px);height:auto;display:block}
 .ed-w{transition:opacity .35s}
 .ed-show{position:relative;height:560px}
 .ed-go{position:absolute;inset:0;display:block;pointer-events:none}
@@ -22,7 +22,7 @@ html{scroll-behavior:smooth}
 .ed-t:hover{background:#2A2A2E}
 .ed-t[aria-pressed="true"]{background:#F4F4F2;color:#121214}
 .ed-t[aria-pressed="true"] .ed-k{color:#55585F}
-@media (min-width:1500px){.ed-hero{height:62.5vw!important;max-height:1120px}.ed-fig{top:14.6vw;width:41vw}}
+@media (min-width:1500px){.ed-hero{height:62.5vw!important;max-height:1120px}.ed-fig{top:15.5vw;width:41vw}}
 @media (max-width:1240px){.ed-s{display:none}.ed-show{height:auto;aspect-ratio:8/5;max-width:760px;margin:28px auto 0}.ed-h{width:100%}}
 @media (max-width:1000px){.ed-tiles{grid-template-columns:repeat(2,minmax(0,1fr))!important}.ed-tiles>:last-child{grid-column:1/-1}}
 @media (max-width:760px){.ed-state{padding-top:130px!important;padding-bottom:130px!important}.ed-hero h1{top:120px!important;font-size:29vw!important;line-height:.8!important;white-space:normal!important;text-indent:0!important;word-spacing:0!important}.ed-fig{left:24vw;top:275px;width:82vw}}
