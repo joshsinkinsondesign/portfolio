@@ -6,12 +6,22 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://www.joshsinkinsondesign.com/aura</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://www.joshsinkinsondesign.com/signup-flow</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://www.joshsinkinsondesign.com/campaign-creator</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.joshsinkinsondesign.com/design-system</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
