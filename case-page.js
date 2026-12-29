@@ -16,8 +16,16 @@
   }
 
   const holder = (e) => e.closest('figure,.cs-lap'), go = (v) => { const p = v.play(); if (p) p.catch(() => {}); };
-  const label = (v) => { const b = holder(v).querySelector('.cs-pause'); if (b) b.textContent = v.dataset.off ? 'Play' : 'Pause'; };
+  const icon = (b, off, what) => { b.innerHTML = `<svg viewBox="0 0 12 12" aria-hidden="true"><path d="${off ? 'M3 1.5v9L10.5 6z' : 'M3 2h2v8H3zM7 2h2v8H7z'}"/></svg>`; b.setAttribute('aria-label', `${off ? 'Play' : 'Pause'} the ${what}`); };
+  const label = (v) => { const b = holder(v).querySelector('.cs-pause'); if (b) icon(b, v.dataset.off, 'video'); };
   const io = new IntersectionObserver((es) => es.forEach(({ target: v, isIntersecting }) => { if (isIntersecting && !v.dataset.off) go(v); else v.pause(); }), { threshold: 0.2 });
   all('.cs-v').forEach((v) => { v.muted = true; if (calm) v.dataset.off = '1'; label(v); io.observe(v); });
   all('.cs-pause').forEach((b) => b.addEventListener('click', () => { const v = holder(b).querySelector('video'); if (v.dataset.off) { delete v.dataset.off; go(v); } else { v.dataset.off = '1'; v.pause(); } label(v); }));
+})();
+
+// The menu becomes a slim solid bar once the page scrolls.
+(() => {
+  const nav = document.querySelector('nav[aria-label="Main"]'); if (!nav) return;
+  const set = () => nav.classList.toggle('is-stuck', window.scrollY > 8);
+  document.addEventListener('scroll', set, { passive: true }); set();
 })();

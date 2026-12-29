@@ -14,11 +14,11 @@ a:focus-visible,button:focus-visible{outline:3px solid #2F62F0;outline-offset:4p
 .cs-facts dt{font-weight:600}.cs-facts dd{margin:0}
 .cs-sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 48px}
 .cs-wrap{display:grid;grid-template-columns:216px minmax(0,1fr);gap:0 72px;padding-left:clamp(20px,3.4vw,48px)}
-.cs-toc{position:sticky;top:32px;align-self:start;display:flex;flex-direction:column;padding-top:8px}
+.cs-toc{position:sticky;top:92px;align-self:start;display:flex;flex-direction:column;padding-top:8px}
 .cs-toc a{display:flex;align-items:center;min-height:36px;font-size:0.86em;line-height:1.2;color:var(--soft);text-decoration:none}
 .cs-toc a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
 .cs-toc a[aria-current="true"]{color:var(--ink);font-weight:600}
-.cs-sec{padding:0 clamp(20px,3.4vw,48px) clamp(84px,8.4vw,124px) 0;scroll-margin-top:32px}
+.cs-sec{padding:0 clamp(20px,3.4vw,48px) clamp(84px,8.4vw,124px) 0;scroll-margin-top:24px}
 .cs-tag{margin:0 0 14px;font-weight:600;line-height:1.3}
 .cs-cols{margin-top:36px;columns:2;column-gap:52px}
 .cs-cols p{margin:0 0 16px;orphans:2;widows:2;text-wrap:pretty}
@@ -50,8 +50,8 @@ a:focus-visible,button:focus-visible{outline:3px solid #2F62F0;outline-offset:4p
 .cs-clip{margin:36px calc(-1 * clamp(20px,3.4vw,48px)) 0 0}.cs-clip figcaption{margin-top:8px;padding-right:clamp(20px,3.4vw,48px);display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:.9em;line-height:1.35}
 .cs-film,.cs-phone{position:relative;overflow:hidden;background:#000}
 .cs-phone{border:9px solid #0A0A0B;border-radius:44px;box-shadow:0 0 0 1.5px #55565B,0 24px 30px rgba(90,24,0,.35)}
-.cs-pause{flex:none;min-height:44px;padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;cursor:pointer}
-.cs-pause:hover{text-decoration-thickness:2px}.cs-lap .cs-pause{position:absolute;left:50%;bottom:-56px;width:80px;margin-left:-40px}
+.cs-pause{position:relative;flex:none;box-sizing:border-box;display:inline-grid;place-items:center;width:44px;height:44px;padding:0;border:0;background:none;color:inherit;cursor:pointer}.cs-pause::before{content:"";position:absolute;inset:6px;border:1px solid currentColor;border-radius:50%}.cs-pause svg{display:block;width:12px;height:12px;fill:currentColor}.cs-pause:hover::before{border-width:2px}
+.cs-lap .cs-pause{position:absolute;left:50%;bottom:-56px;margin-left:-22px}.cs-clip .cs-pause{margin-right:-6px}.cs-three .cs-pause,.cs-n3 .cs-pause{display:grid;margin:4px 0 0 -6px}
 .cs-aura .cs-cols p{break-inside:avoid}
 @media (max-width:760px){.cs-lap{width:auto;max-width:none;margin:36px -9vw 84px 0}.cs-aura .cs-hero{padding-right:0!important}.cs-aura .cs-hero>nav{padding-right:20px!important}.cs-clip{margin-left:-20px}.cs-clip figcaption{padding:0 20px}.cs-aura .cs-panel.cs-n3{grid-template-columns:minmax(0,270px)}.cs-aura .cs-n3>:not(:nth-child(2)){display:none}}
 
@@ -87,3 +87,9 @@ h2+.cs-h3{margin-top:44px}.cs-h3+.cs-one,.cs-h3+.cs-cols{margin-top:18px}
 .cs-narrow{display:none}
 .cs-next .cs-duo{display:flex;justify-content:center;gap:28px;margin-bottom:-230px;padding-right:48px}.cs-next .cs-duo img{width:min(23vw,270px)}.cs-duo img+img{margin-top:56px}
 @media (max-width:760px){.cs-hero-2{grid-template-columns:minmax(0,1fr)}.cs-hero-2>nav{padding-right:20px!important}.cs-hero-2 .cs-title{padding-bottom:0!important;padding-right:20px}.cs-art{margin:36px 0 48px}.cs-art-laptop{margin-right:-9vw}.cs-art-bags{padding:0 20px 0 0}.cs-about{margin-bottom:36px;padding-bottom:32px}.cs-fig,.cs-ba{margin-left:-20px}.cs-in{margin-left:0}.cs-fig:not(.cs-tint):not(.cs-in) .cs-cap,.cs-bah,.cs-bac{padding:0 20px}.cs-g-two,.cs-step{grid-template-columns:minmax(0,1fr)}.cs-g-three,.cs-g-four{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 14px}.cs-g-five{gap:28px 14px}.cs-g-five>div,.cs-g-five>div:nth-child(n+4){grid-column:span 3}.cs-g.cs-one-m{grid-template-columns:minmax(0,1fr)}.cs-wide{display:none}.cs-narrow{display:block}.cs-nums-3{grid-template-columns:minmax(0,1fr)}.cs-nums-4 p:first-child{font-size:52px!important}.cs-next .cs-duo{gap:16px;margin-bottom:-160px;padding-right:20px}.cs-next .cs-duo img{width:40vw}}
+
+/* The menu follows the page: clear over the opening, then a slim solid bar */
+html{scroll-padding-top:60px}
+nav[aria-label="Main"]{position:fixed!important;z-index:40!important;transition:padding .2s,background-color .2s}
+nav[aria-label="Main"].is-stuck{padding-top:8px!important;padding-bottom:8px!important;background:inherit}
+@media (prefers-reduced-motion:reduce){nav[aria-label="Main"]{transition:none}}
