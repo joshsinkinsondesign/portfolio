@@ -56,8 +56,8 @@ html{scroll-behavior:smooth;scroll-padding-top:104px}
 .nv-l{gap:12px;font-size:16px;font-weight:600;letter-spacing:-.01em}
 .nv-g a.nv-a{display:flex;align-items:center;min-height:48px;padding:0 11px;font-size:15px;font-weight:600}
 .nv-a:hover{text-decoration:underline!important;text-underline-offset:6px}
-.nv.is-moved .nv-g{background:rgba(24,24,27,.74);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
-.nv.is-moved .nv-g.on-light{background:rgba(255,255,255,.84);color:#111214}
+.nv{transition:background-color .25s}
+.nv.is-moved{background:rgba(18,18,20,.94);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
 .nv a:focus-visible{outline:3px solid currentColor;outline-offset:-3px;border-radius:12px}
 @media (max-width:480px){.nv{padding:10px 8px}.nv-n{display:none}}
 @media (prefers-reduced-motion:reduce){.nv-g{transition:none}}

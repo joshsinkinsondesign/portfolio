@@ -12,12 +12,6 @@
   const nav = () => {
     const n = document.querySelector('.nv'), top = document.querySelector('#top'); if (!n || !top) return;
     n.classList.toggle('is-moved', top.getBoundingClientRect().top < -24);
-    const light = $('[data-tone="light"]').filter((x) => !x.matches('.ed-s:not(.is-on)')).map((x) => x.getBoundingClientRect());
-    n.querySelectorAll('.nv-g').forEach((g) => {
-      const r = g.getBoundingClientRect(), y = r.top + r.height / 2;
-      const under = light.reduce((s, b) => s + (b.top <= y && b.bottom >= y ? Math.max(0, Math.min(r.right, b.right) - Math.max(r.left, b.left)) : 0), 0);
-      g.classList.toggle('on-light', under > r.width * 0.45);
-    });
   };
   const draw = () => { nav(); const s = $('.ec-sec'); let n = 0; s.forEach((e, i) => { if (e.getBoundingClientRect().top < window.innerHeight * 0.4) n = i; }); $('.ec-toc a').forEach((a, i) => a.setAttribute('aria-current', i === n ? 'true' : 'false')); };
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) $('.ec-vid').forEach((f) => { f.querySelector('video').pause(); f.querySelector('.ec-pause').textContent = 'Play'; });
