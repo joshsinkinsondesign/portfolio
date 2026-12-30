@@ -11,6 +11,11 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://www.joshsinkinsondesign.com/bluumly</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://www.joshsinkinsondesign.com/signup-flow</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
