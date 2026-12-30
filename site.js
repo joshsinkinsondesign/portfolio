@@ -24,3 +24,25 @@
   const secs = all('.mv-sec'), toc = all('.mv-toc a');
   if (toc.length) { const mark = () => { let n = -1; secs.forEach((e, i) => { if (e.getBoundingClientRect().top < innerHeight * 0.45) n = i; }); toc.forEach((a, i) => { if (i === n) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); }); }; document.addEventListener('scroll', mark, { passive: true }); mark(); }
 })();
+
+// Before and after slider on the Aura page.
+(() => {
+  const ba = document.querySelector('.mv-ba'); if (ba) {
+    const stage = ba.querySelector('.mv-stage'), grip = ba.querySelector('.mv-grip'), pairs = [...ba.querySelectorAll('.mv-pair')], tabs = [...ba.querySelectorAll('.mv-tab')]; let x = 50, held = false, from = null;
+    const set = (v) => { x = Math.max(0, Math.min(100, v)); stage.style.setProperty('--x', x + '%'); grip.setAttribute('aria-valuenow', Math.round(x)); grip.setAttribute('aria-valuetext', Math.round(x) + '% August'); };
+    const at = (e) => { const r = stage.getBoundingClientRect(); set((e.clientX - r.left) / r.width * 100); };
+    stage.addEventListener('pointerdown', (e) => { if (e.button) return; held = true; from = e.pointerType === 'mouse' ? null : [e.clientX, e.clientY]; stage.setPointerCapture(e.pointerId); if (!from) { at(e); e.preventDefault(); grip.focus({ preventScroll: true }); } });
+    stage.addEventListener('pointermove', (e) => {
+      if (!held) return;
+      // On touch, wait for a clear sideways drag so scrolling past doesn't move the slider.
+      if (from) { const dx = Math.abs(e.clientX - from[0]), dy = Math.abs(e.clientY - from[1]); if (dx < 6 || dx < dy) { if (dy > 10) held = false; return; } from = null; }
+      at(e);
+    });
+    ['pointerup', 'pointercancel', 'lostpointercapture'].forEach((n) => stage.addEventListener(n, () => { held = false; }));
+    stage.addEventListener('click', at);
+    grip.addEventListener('keydown', (e) => { const d = { ArrowLeft: x - 5, ArrowDown: x - 5, ArrowRight: x + 5, ArrowUp: x + 5, PageDown: x - 20, PageUp: x + 20, Home: 0, End: 100 }[e.key]; if (d !== undefined) { set(d); e.preventDefault(); } });
+    tabs.forEach((b, i) => b.addEventListener('click', () => { pairs.forEach((p, k) => { p.hidden = k !== i; }); tabs.forEach((t, k) => t.setAttribute('aria-pressed', k === i ? 'true' : 'false')); set(50); }));
+    // The other screens load once this one is on screen, so switching is instant.
+    const near = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { ba.querySelectorAll('img').forEach((i) => { i.loading = 'eager'; }); near.disconnect(); } }, { rootMargin: '300px' }); near.observe(ba);
+  }
+})();
